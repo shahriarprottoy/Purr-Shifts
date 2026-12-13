@@ -175,8 +175,8 @@ export const SHIFT_META: Record<
   adoption: {
     title: 'Adoption visits',
     short: 'Adoption',
-    start: '12:00',
-    end: '15:00',
+    start: '09:30',
+    end: '12:30',
     icon: 'home-heart',
     gradient: ['#FFA3BE', '#E2557F'],
     tint: '#FFEFF4',

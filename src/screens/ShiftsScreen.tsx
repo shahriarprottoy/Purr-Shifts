@@ -311,7 +311,7 @@ function CoordinatorHome({ openShift }: { openShift: (id: string) => void }) {
                     onPress={() => notify(s.id)}
                     accessibilityRole="button"
                     accessibilityLabel={`Notify ${n} eligible volunteers`}
-                    style={{ flexDirection: 'row', alignItems: 'center', gap: 6, paddingVertical: 6, paddingHorizontal: 12, borderRadius: 99, backgroundColor: colors.ink }}
+                    style={{ flexDirection: 'row', alignItems: 'center', gap: 8, minHeight: 44, paddingHorizontal: 16, borderRadius: 14, backgroundColor: colors.ink }}
                   >
                     <Icon name="bell-ring-outline" size={15} color="#fff" />
                     <Txt size={13} weight="bold" color="#fff">
